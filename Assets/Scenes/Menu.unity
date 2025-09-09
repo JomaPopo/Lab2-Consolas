@@ -462,6 +462,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2696610305977184139, guid: 6284ef6cc04e46c41a126bb1f02ccc6c, type: 3}
+      propertyPath: moveSpeed
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 2947735981022454027, guid: 6284ef6cc04e46c41a126bb1f02ccc6c, type: 3}
       propertyPath: m_AnchorMax.x
       value: 1

@@ -102,7 +102,7 @@ GameObject:
   - component: {fileID: 2696610305977184139}
   m_Layer: 0
   m_Name: Tank 1
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -468,7 +468,7 @@ GameObject:
   - component: {fileID: 1903013607116391633}
   m_Layer: 0
   m_Name: Tank Mesh
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
